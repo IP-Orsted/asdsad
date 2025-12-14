@@ -1,0 +1,14 @@
+D:\!proga\Paaaa\6th\lab6\obj\Debug\net9.0\lab6.GeneratedMSBuildEditorConfig.editorconfig
+D:\!proga\Paaaa\6th\lab6\obj\Debug\net9.0\lab6.AssemblyInfoInputs.cache
+D:\!proga\Paaaa\6th\lab6\obj\Debug\net9.0\lab6.AssemblyInfo.cs
+D:\!proga\Paaaa\6th\lab6\obj\Debug\net9.0\lab6.csproj.CoreCompileInputs.cache
+D:\!proga\Paaaa\6th\lab6\bin\Debug\net9.0\lab6.exe
+D:\!proga\Paaaa\6th\lab6\bin\Debug\net9.0\lab6.deps.json
+D:\!proga\Paaaa\6th\lab6\bin\Debug\net9.0\lab6.runtimeconfig.json
+D:\!proga\Paaaa\6th\lab6\bin\Debug\net9.0\lab6.dll
+D:\!proga\Paaaa\6th\lab6\bin\Debug\net9.0\lab6.pdb
+D:\!proga\Paaaa\6th\lab6\obj\Debug\net9.0\lab6.dll
+D:\!proga\Paaaa\6th\lab6\obj\Debug\net9.0\refint\lab6.dll
+D:\!proga\Paaaa\6th\lab6\obj\Debug\net9.0\lab6.pdb
+D:\!proga\Paaaa\6th\lab6\obj\Debug\net9.0\lab6.genruntimeconfig.cache
+D:\!proga\Paaaa\6th\lab6\obj\Debug\net9.0\ref\lab6.dll
